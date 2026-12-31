@@ -1,0 +1,1 @@
+async function e(){try{let e=navigator.storage?.getDirectory;if(typeof e!=`function`)return!1;let t=new Promise(e=>setTimeout(()=>e(`tarde`),1500));return await Promise.race([e.call(navigator.storage),t]),!1}catch(e){let t=String(e?.message??e);return/unknown transient reason/i.test(t)||/security error/i.test(t)}}export{e as esModoPrivado};
